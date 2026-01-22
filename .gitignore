@@ -1,0 +1,45 @@
+# Video files (too large for GitHub - upload to YouTube instead)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+
+# API keys and secrets
+.env
+.env.local
+.env.*.local
+*.key
+.api-key
+secrets.json
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+logs/
